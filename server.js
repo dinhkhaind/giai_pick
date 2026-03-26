@@ -3,7 +3,7 @@ const XLSX = require('xlsx');
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const FILE = path.join(__dirname, 'Tiền tham gia + ủng hộ giải .xlsx');
 
 app.use(express.urlencoded({ extended: true }));
